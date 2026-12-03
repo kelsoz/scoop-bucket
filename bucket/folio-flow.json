@@ -1,12 +1,12 @@
 {
-    "version": "0.5.0-build.6.3",
+    "version": "0.5.0-build.12.1",
     "description": "Fast, minimalist PDF reader and page editor built with Rust",
     "homepage": "https://github.com/kelsoz/Folio-Flow",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kelsoz/Folio-Flow/releases/download/v0.5.0-build.6.3/Folio-Flow-v0.5.0-build.6.1-Windows-x64.zip",
-            "hash": "08617f6d190922060690bd3b36353aa0f9d01eba8d367a27381a4e310ace9951"
+            "url": "https://github.com/kelsoz/Folio-Flow/releases/download/v0.5.0-build.12.1/Folio-Flow-v0.5.0-build.12.1-Windows-x64.zip",
+            "hash": "661e6ca32fce8fc68856ca841ae54563259a1654e2b0c1ad405f4c20b4aa293f"
         }
     },
     "extract_dir": "Folio Flow",
